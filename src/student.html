@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students - Campus Connect</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>CAMPUS CONNECT</h1>
+        <p>Connect. Learn. Grow together</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="students.html">Students</a>
+        <a href="clubs.html">Clubs</a>
+        <a href="study-groups.html">Study Groups</a>
+        <a href="profile.html">My Profile</a>
+    </nav>
+
+    
+        
+<main>
+    <section class="students-page">
+        <h2>Student Directory</h2>
+        <p>Discover and connect with fellow students.</p>
+
+<div class="student-search">
+    <input
+        type="text"
+        id="studentSearch"
+        placeholder="Search students by name or department..."
+    >
+    <button type="button" id="studentSearchButton">Search</button>
+</div>
+<div class="department-filter">
+    <label for="departmentFilter">Filter by department:</label>
+
+    <select id="departmentFilter">
+        <option value="all">All Departments</option>
+        <option value="Software Engineering">Software Engineering</option>
+        <option value="Computer Engineering">Computer Engineering</option>
+        <option value="Networking">Networking</option>
+    </select>
+</div>
+
+        <div class="student-list">
+
+            <div class="student-card">
+    <img src="images/student1.jpg" alt="Student One" class="student-picture">
+    <h3>Student One</h3>
+    <p>Software Engineering</p>
+    <p>Level 3</p>
+    <button type="button" class="connect-button">Connect</button>
+</div>
+
+            <div class="student-card">
+                <img src="images/student1.jpg" alt="Student two" class="student-picture">
+                <h3>Student Two</h3>
+                <p>Computer Engineering</p>
+                <p>Level 2</p>
+            <button type="button" class="connect-button">Connect</button>
+
+            </div>
+
+            <div class="student-card">
+                <img src="images/student1.jpg" alt="Student Three" class="student-picture">
+                <h3>Student Three</h3>
+                <p>Networking</p>
+                <p>Level 3</p>
+                <button type="button" class="connect-button">Connect</button>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+
+    <footer>
+        <p>&copy; 2026 CampusConnect. All rights reserved.</p>
+        <p>Connecting students, building communities</p>
+    </footer>
+<script src="js/main.js"></script>
+</body>
+</html>
